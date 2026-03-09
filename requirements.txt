@@ -1,0 +1,14 @@
+
+pandas
+scikit-learn
+xgboost
+fastapi
+uvicorn
+kafka-python
+mlflow
+prometheus-client
+joblib
+requests
+feast
+apache-airflow
+evidently

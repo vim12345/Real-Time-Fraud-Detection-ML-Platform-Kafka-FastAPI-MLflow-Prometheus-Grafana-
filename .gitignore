@@ -1,0 +1,34 @@
+# Python
+venv/
+__pycache__/
+*.pyc
+
+# ML models
+*.pkl
+*.joblib
+*.h5
+*.pt
+
+# Data
+data/
+datasets/
+*.csv
+*.parquet
+
+# Logs
+logs/
+*.log
+
+# Docker
+docker-volumes/
+
+# Kafka
+kafka-data/
+zookeeper-data/
+
+# Node
+node_modules/
+
+# OS
+.DS_Store
+Thumbs.db
